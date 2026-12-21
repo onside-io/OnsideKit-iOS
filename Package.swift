@@ -13,13 +13,13 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "OnsideKit",
-            url: "https://github.com/onside-io/OnsideKit-iOS/releases/download/3.0.1/OnsideKit.xcframework.zip",
-            checksum: "6ef8dbb7f63a3012ef6a3752b4663e738859374bb2ffeb46fdeb278aa3ec89d8"
+            url: "https://github.com/onside-io/OnsideKit-iOS/releases/download/3.0.2/OnsideKit.xcframework.zip",
+            checksum: "ac6cf749ab62ad9ec6d1ee9ee1acccc2e1e9614a57dba7b6b632fb235884c363"
         ),
         .binaryTarget(
             name: "OnsideKitLite",
-            url: "https://github.com/onside-io/OnsideKit-iOS/releases/download/3.0.1/OnsideKitLite.xcframework.zip",
-            checksum: "c346702f078f9ab6b6526738722dc9e1ee46fd4b897219fc36b7342086f766a0"
+            url: "https://github.com/onside-io/OnsideKit-iOS/releases/download/3.0.2/OnsideKitLite.xcframework.zip",
+            checksum: "1b1f6688d40b204f3d82226529fe60f26c546814fea46037d36a200db8b6632f"
         )
     ]
 )
